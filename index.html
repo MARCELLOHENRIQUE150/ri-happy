@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ri Happy Teresina</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(180deg,#FFE600,#FFD000,#FFA500);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+}
+
+.container{
+    width:100%;
+    max-width:430px;
+    background:white;
+    padding:35px 25px;
+    border-radius:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.20);
+    text-align:center;
+}
+
+.logo{
+    width:150px;
+    border-radius:25px;
+    margin-bottom:15px;
+}
+
+h1{
+    color:#ff6600;
+    font-size:2rem;
+    font-weight:700;
+}
+
+.local{
+    color:#666;
+    margin-top:5px;
+    margin-bottom:25px;
+}
+
+.descricao{
+    color:#444;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.titulo{
+    color:#ff6600;
+    font-size:1.1rem;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.botao{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    background:#ff7b00;
+    color:#ff7b00;
+    padding:5px;
+    border-radius:18px;
+    margin-bottom:18px;
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(255,123,0,.3);
+}
+
+.botao span{
+    background:#ffe600;
+    width:100%;
+    padding:16px;
+    border-radius:14px;
+    font-weight:600;
+    font-size:17px;
+}
+
+.botao:hover{
+    transform:translateY(-4px);
+}
+
+.redes{
+    margin-top:30px;
+}
+
+.redes a{
+    text-decoration:none;
+    font-size:30px;
+    margin:0 10px;
+}
+
+.rodape{
+    margin-top:35px;
+    color:#888;
+    font-size:14px;
+}
+/* Emojis subindo */
+
+.emoji-container{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.emoji-container span{
+    position: absolute;
+    bottom: -50px;
+    font-size: 30px;
+    opacity: 0.25;
+    animation: subir 12s linear infinite;
+}
+
+/* Posições e velocidades diferentes */
+
+.emoji-container span:nth-child(1){
+    left: 5%;
+    animation-duration: 10s;
+}
+
+.emoji-container span:nth-child(2){
+    left: 20%;
+    animation-duration: 14s;
+}
+
+.emoji-container span:nth-child(3){
+    left: 35%;
+    animation-duration: 12s;
+}
+
+.emoji-container span:nth-child(4){
+    left: 50%;
+    animation-duration: 16s;
+}
+
+.emoji-container span:nth-child(5){
+    left: 65%;
+    animation-duration: 11s;
+}
+
+.emoji-container span:nth-child(6){
+    left: 80%;
+    animation-duration: 15s;
+}
+
+.emoji-container span:nth-child(7){
+    left: 90%;
+    animation-duration: 13s;
+}
+
+.emoji-container span:nth-child(8){
+    left: 45%;
+    animation-duration: 17s;
+}
+
+@keyframes subir{
+    0%{
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10%{
+        opacity: 1;
+    }
+
+    100%{
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="emoji-container">
+    <span>☀️</span>
+    <span>☀️</span>
+    <span>☀️</span>
+    <span>☀️</span>
+    <span>☀️</span>
+    <span>☀️</span>
+    <span>☀️</span>
+    <span>☀️</span>
+</div>
+
+<div class="container">
+
+    <!-- COLOQUE A LOGO DA RI HAPPY -->
+    <img src="ft1.jpeg" class="logo">
+
+    <h1>Ri Happy</h1>
+
+    <div class="local">
+        📍 Teresina - PI
+    </div>
+
+    <div class="descricao">
+        A maior loja de brinquedos do Brasil! 💛<br>
+    </div>
+
+    <div class="titulo">
+        🌅 Conheça nossos serviços 🌅
+    </div>
+
+    <a href="https://wa.me/message/FXF7NAYNXDL4O1" class="botao">
+        <span>🛍️ Comprar pelo WhatsApp</span>
+    </a>
+
+    <a href="https://chat.whatsapp.com/LIbjGVqBVdu283SxcXBOmB?s=sh&p=a&ilr=1" class="botao">
+        <span>🎁 grupo de promoções e novidades</span>
+    </a>
+
+    <a href="https://maps.app.goo.gl/B4mbGH814QcSNcPj8" class="botao">
+        <span>📍 Como Chegar na Loja</span>
+    </a>
+
+    <a href="https://www.instagram.com/rihappytheshopping?igsh=ZzZ6b3VmZ3FrNzA5" class="botao">
+        <span>📸 Instagram Oficial</span>
+    </a>
+
+    <div class="titulo">
+        Quanto mais brincadeira, melhor ✨
+    </div>
+
+    <div class="redes">
+        <a href="https://www.instagram.com/rihappytheshopping?igsh=ZzZ6b3VmZ3FrNzA5">📸</a>
+        <a href="https://wa.me/message/FXF7NAYNXDL4O1">💬</a>
+        <a href="https://chat.whatsapp.com/LIbjGVqBVdu283SxcXBOmB?s=sh&p=a&ilr=1">🎁</a>
+    </div>
+
+    <div class="rodape">
+        💛 Ri Happy Teresina - PI 💛<br>
+        Brincar faz feliz!
+    </div>
+
+</div>
+
+</body>
+</html>
